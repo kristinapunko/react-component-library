@@ -1,0 +1,82 @@
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  color:white;
+  font-family: 'Nunito Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  min-width: 250px;
+  max-width: 350px;
+  animation: slideFadeIn 0.3s ease-out;
+  z-index: 9999;
+}
+
+.open {
+  animation: fadeInDown 0.3s ease forwards;
+}
+  
+.closing {
+  animation: fadeOutUp 0.3s ease forwards;
+}
+  
+.icon {
+  font-size: 1.2rem;
+}
+  
+.message {
+  flex: 1;
+}
+  
+.close {
+  background: none;
+  outline: none;
+  right:4px;
+  top: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color:white;
+}
+  
+.success {
+  background: #3C8A67;
+}
+  
+.error {
+  background: #A51935;
+}
+  
+.warning {
+  background: #e8ed08;
+}
+  
+.info {
+  background: #033E8C;
+}
+  
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  
+@keyframes fadeOutUp {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
